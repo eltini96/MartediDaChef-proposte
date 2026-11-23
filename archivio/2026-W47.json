@@ -1,0 +1,1094 @@
+{
+  "formato": "martedi-da-chef/ricette-1",
+  "settimana": "2026-W47",
+  "aggiornato": "2026-11-16",
+  "nota": "Zucca, verza, radicchio, finocchi, lenticchie, mele e pere: i sapori di metà novembre.",
+  "ricette": [
+    {
+      "titolo": "Lasagne con la zucca",
+      "categoria": "Primi",
+      "porzioni": 6,
+      "tempoPrep": 40,
+      "tempoCottura": 30,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "zucca",
+          "qta": 1.8,
+          "unita": "kg",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "sfoglie di lasagna all'uovo",
+          "qta": 15,
+          "unita": "pz"
+        },
+        {
+          "nome": "scamorza affumicata",
+          "qta": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "mozzarella",
+          "qta": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "Grana Padano DOP grattugiato",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "latte intero",
+          "qta": 1,
+          "unita": "l"
+        },
+        {
+          "nome": "burro",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 3,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 25,
+          "unita": "g"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "salvia",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "noce moscata",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Pulisci la zucca, tagliala a cubetti e infornala a 200°C con olio, aglio, rosmarino, sale e pepe finché diventa tenera e leggermente dorata.",
+        "Schiaccia grossolanamente la zucca cotta con una forchetta, ottenendo una purea rustica, e tienila da parte.",
+        "Prepara la besciamella: sciogli il burro, aggiungi la farina e mescola, poi versa il latte a filo mescolando; insaporisci con sale e noce moscata e cuoci finché si addensa.",
+        "Taglia a fettine la scamorza e la mozzarella, dopo aver fatto scolare bene quest'ultima.",
+        "In una pirofila alterna besciamella, sfoglie, purea di zucca, formaggi e una spolverata di Grana, ripetendo gli strati fino a esaurire gli ingredienti.",
+        "Termina con besciamella, Grana e qualche foglia di salvia, e inforna a 200°C per circa 30 minuti, fino a ottenere una crosticina dorata.",
+        "Lascia riposare qualche minuto prima di porzionare."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "zucca"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Lasagne-con-la-zucca.html"
+      }
+    },
+    {
+      "titolo": "Pasta e lenticchie",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 20,
+      "tempoCottura": 50,
+      "difficolta": "Facile",
+      "costo": "Molto basso",
+      "ingredienti": [
+        {
+          "nome": "ditaloni rigati",
+          "qta": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "lenticchie",
+          "qta": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "pancetta affumicata",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "passata di pomodoro",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "carote",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "sedano",
+          "qta": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo vegetale",
+          "qta": 1,
+          "unita": "l"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "timo",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP",
+          "qta": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoncino secco",
+          "qta": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Trita finemente carota, cipolla e sedano e tagliuzza la pancetta a striscioline.",
+        "Scalda l'olio con l'aglio, il peperoncino e le erbe aromatiche, poi unisci la pancetta e lasciala rosolare.",
+        "Aggiungi il trito di verdure e fallo appassire a fuoco dolce per qualche minuto.",
+        "Versa le lenticchie e la passata, copri con il brodo caldo e cuoci per circa 30 minuti, finché i legumi sono morbidi.",
+        "Elimina aglio ed erbe, unisci la pasta direttamente nella zuppa e prosegui la cottura aggiungendo brodo o acqua calda se serve.",
+        "Quando la pasta è al dente spegni, regola di sale e pepe e lascia riposare un paio di minuti.",
+        "Servi con una spolverata di Parmigiano e un filo d'olio crudo."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "legumi"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Pasta-e-lenticchie.html"
+      }
+    },
+    {
+      "titolo": "Riso e verza",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 10,
+      "tempoCottura": 50,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "riso vialone nano",
+          "qta": 320,
+          "unita": "g"
+        },
+        {
+          "nome": "verza",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "Grana Padano DOP grattugiato",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle dorate",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo vegetale",
+          "qta": 1.1,
+          "unita": "l"
+        },
+        {
+          "nome": "pancetta tesa",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Elimina le foglie esterne più dure della verza, tagliala a listarelle e lavala.",
+        "Trita la cipolla e riducila a dadini la pancetta.",
+        "In una casseruola fai appassire la cipolla nell'olio, aggiungi la pancetta e rosolala qualche minuto.",
+        "Unisci la verza, mescola e lasciala ammorbidire per una decina di minuti.",
+        "Versa il riso e il brodo caldo, e cuoci a fuoco medio mescolando ogni tanto fino a ottenere una consistenza cremosa.",
+        "A fine cottura regola di sale e pepe e manteca con il Grana grattugiato.",
+        "Lascia riposare un minuto e servi ben caldo."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "verza"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Riso-e-verza.html"
+      }
+    },
+    {
+      "titolo": "Fusilli bucati alla crema di radicchio",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 20,
+      "tempoCottura": 30,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "fusilli bucati corti",
+          "qta": 320,
+          "unita": "g"
+        },
+        {
+          "nome": "radicchio di Treviso",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "cipollotti",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 20,
+          "unita": "g"
+        },
+        {
+          "nome": "pecorino",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "panna fresca liquida",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "timo",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lava il radicchio e tagliuzzalo; affetta i cipollotti.",
+        "Fai appassire i cipollotti nell'olio a fuoco dolce, poi aggiungi il radicchio e il timo.",
+        "Cuoci per circa 15 minuti, con un po' d'acqua se si asciuga troppo, regolando di sale e pepe.",
+        "Frulla il radicchio con la panna e il pecorino fino a ottenere una crema liscia, tenendo da parte qualche foglia per decorare.",
+        "Lessa i fusilli in acqua salata e scolali al dente conservando un po' di acqua di cottura.",
+        "Condisci la pasta con la crema, allungando con l'acqua di cottura se serve.",
+        "Servi con un pizzico di pepe e il radicchio tenuto da parte."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "radicchio"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Fusilli-alla-crema-di-radicchio.html"
+      }
+    },
+    {
+      "titolo": "Involtini di verza vegetariani",
+      "categoria": "Secondi",
+      "porzioni": 4,
+      "tempoPrep": 20,
+      "tempoCottura": 30,
+      "difficolta": "Facile",
+      "costo": "Medio",
+      "ingredienti": [
+        {
+          "nome": "verza grande",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "ceci precotti sgocciolati",
+          "qta": 460,
+          "unita": "g"
+        },
+        {
+          "nome": "carote",
+          "qta": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "cipolle rosse",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olive taggiasche",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "tahina",
+          "qta": 3,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Separa le foglie più grandi della verza e sbollentale in acqua salata per pochi minuti, poi scolale e asciugale.",
+        "Taglia a pezzetti carote e cipolla e saltale in padella con un filo d'olio e l'aglio finché si ammorbidiscono.",
+        "Frulla grossolanamente i ceci con la tahina, un po' d'olio, sale e pepe.",
+        "Unisci al composto di ceci le verdure saltate e le olive tagliate a rondelle.",
+        "Distribuisci il ripieno al centro di ogni foglia, ripiega i lati e arrotola formando degli involtini.",
+        "Disponili in una teglia con le chiusure verso il basso, condiscili con un filo d'olio e cuocili in forno a 180°C per circa 20 minuti.",
+        "Servili caldi, con il fondo di cottura."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "verza",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Involtini-di-verza-vegetariani.html"
+      }
+    },
+    {
+      "titolo": "Stufato di rape rosse e lenticchie",
+      "categoria": "Secondi",
+      "porzioni": 4,
+      "tempoPrep": 15,
+      "tempoCottura": 140,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "barbabietole (rape rosse)",
+          "qta": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "lenticchie",
+          "qta": 180,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolline",
+          "qta": 170,
+          "unita": "g"
+        },
+        {
+          "nome": "carote viola",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "carote",
+          "qta": 85,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "zenzero fresco",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "radice piccola"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "alloro",
+          "qta": 5,
+          "unita": "foglia"
+        },
+        {
+          "nome": "cannella in stecca",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "vino rosso corposo",
+          "qta": 125,
+          "unita": "ml"
+        },
+        {
+          "nome": "acqua",
+          "qta": 700,
+          "unita": "ml"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 25,
+          "unita": "g"
+        },
+        {
+          "nome": "burro",
+          "qta": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "timo fresco",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Sbuccia le barbabietole e le carote e tagliale a pezzi regolari; pulisci le cipolline lasciandole intere.",
+        "In una casseruola scalda olio e burro con aglio, zenzero grattugiato, rosmarino, alloro, cannella e timo.",
+        "Aggiungi le cipolline e le verdure a pezzi e lasciale rosolare per alcuni minuti.",
+        "Sfuma con il vino rosso e fallo evaporare.",
+        "Unisci le lenticchie e l'acqua, copri e cuoci a fuoco basso per circa 2 ore, mescolando ogni tanto.",
+        "Regola di sale e pepe verso fine cottura e, se serve, fai restringere il fondo a pentola scoperta.",
+        "Elimina cannella e alloro e servi lo stufato ben caldo."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "legumi",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Stufato-di-rape-rosse-e-lenticchie.html"
+      }
+    },
+    {
+      "titolo": "Finocchi al forno",
+      "categoria": "Contorni",
+      "porzioni": 4,
+      "tempoPrep": 15,
+      "tempoCottura": 30,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "finocchi",
+          "qta": 1,
+          "unita": "kg",
+          "nota": "circa 3 grandi, da pulire"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 6,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "miele millefiori",
+          "qta": 2,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "limone",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "solo il succo"
+        },
+        {
+          "nome": "prezzemolo",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Elimina le parti dure dei finocchi, lavali e tagliali a spicchi non troppo sottili.",
+        "Emulsiona l'olio con il miele e il succo di limone, sale e pepe.",
+        "Disponi i finocchi in una teglia rivestita di carta forno e condiscili con l'emulsione, girandoli bene.",
+        "Inforna a 200°C per circa 30 minuti, rigirandoli a metà cottura per farli dorare in modo uniforme.",
+        "Sforna e cospargi con prezzemolo tritato prima di portare in tavola."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "finocchi"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Finocchi-al-forno.html"
+      }
+    },
+    {
+      "titolo": "Polpette di zucca",
+      "categoria": "Antipasti",
+      "porzioni": 16,
+      "tempoPrep": 20,
+      "tempoCottura": 40,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "zucca violina già pulita",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "pangrattato",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP grattugiato",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "scamorza affumicata",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "salvia",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pangrattato per la panatura",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "olio di semi per friggere",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Taglia la zucca a pezzi, condiscila con olio, salvia, sale e pepe e cuocila in forno a 200°C fino a renderla morbida.",
+        "Schiacciala in una ciotola e lasciala intiepidire, eliminando l'eventuale liquido in eccesso.",
+        "Aggiungi uovo, Parmigiano e pangrattato e impasta fino a un composto lavorabile.",
+        "Taglia la scamorza a cubetti piccoli.",
+        "Forma delle palline inserendo un cubetto di scamorza al centro e passale nel pangrattato.",
+        "Friggile in olio caldo a poco a poco, oppure cuocile in forno a 200°C, finché sono dorate.",
+        "Scolale su carta assorbente e servile calde."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "zucca"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Polpette-di-zucca.html"
+      }
+    },
+    {
+      "titolo": "Torta salata al radicchio",
+      "categoria": "Antipasti",
+      "porzioni": 6,
+      "tempoPrep": 15,
+      "tempoCottura": 40,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "radicchio tardivo",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "pasta sfoglia rotonda",
+          "qta": 230,
+          "unita": "g"
+        },
+        {
+          "nome": "cipollotto fresco",
+          "qta": 160,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "qta": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "panna fresca liquida",
+          "qta": 125,
+          "unita": "g"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP grattugiato",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "Asiago",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lava e taglia a strisce il radicchio e affetta il cipollotto.",
+        "Fai appassire il cipollotto nell'olio, aggiungi il radicchio e cuocilo per qualche minuto fino a farlo ammorbidire; sala e pepa.",
+        "Sbatti le uova con la panna e il Parmigiano, poi unisci l'Asiago a cubetti.",
+        "Fodera con la pasta sfoglia una tortiera e bucherella il fondo con una forchetta.",
+        "Distribuisci il radicchio sul fondo e versa il composto di uova e panna.",
+        "Cuoci in forno a 180°C per circa 30 minuti, finché la superficie è dorata.",
+        "Lascia intiepidire prima di sformare e tagliare a fette."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "radicchio"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Torta-salata-al-radicchio.html"
+      }
+    },
+    {
+      "titolo": "Ciambelle di mele in sfoglia",
+      "categoria": "Dolci",
+      "porzioni": 6,
+      "tempoPrep": 30,
+      "tempoCottura": 20,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "mela",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "pasta sfoglia rettangolare",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "1 rotolo"
+        },
+        {
+          "nome": "tuorli",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "panna fresca liquida",
+          "qta": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "zucchero di canna",
+          "qta": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "cannella in polvere",
+          "qta": 1,
+          "unita": "cucchiaino"
+        }
+      ],
+      "passi": [
+        "Sbuccia la mela, eliminane il torsolo e tagliala a cubettini.",
+        "Mescola i cubetti di mela con lo zucchero di canna e la cannella e lasciali insaporire.",
+        "Stendi la sfoglia e ritaglia dei cerchi di due misure: i più grandi per la base e, dai più piccoli, ricava le corone forandoli al centro.",
+        "Disponi un po' di mela al centro di ogni base e coprila con la corona di sfoglia, premendo bene i bordi.",
+        "Sbatti il tuorlo con la panna e spennella la superficie delle ciambelle.",
+        "Cuoci in forno a 200°C per circa 20 minuti, finché sono gonfie e dorate.",
+        "Servile tiepide, a piacere con una spolverata di zucchero a velo."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "mele"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Ciambelle-di-mele-in-sfoglia.html"
+      }
+    },
+    {
+      "titolo": "Torta cocco e mele",
+      "categoria": "Dolci",
+      "porzioni": 8,
+      "tempoPrep": 20,
+      "tempoCottura": 55,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "mele",
+          "qta": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "farina di cocco",
+          "qta": 70,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 180,
+          "unita": "g"
+        },
+        {
+          "nome": "latte",
+          "qta": 170,
+          "unita": "g"
+        },
+        {
+          "nome": "uova medie",
+          "qta": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio di semi di girasole",
+          "qta": 90,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito in polvere per dolci",
+          "qta": 16,
+          "unita": "g"
+        },
+        {
+          "nome": "limone",
+          "qta": 0.5,
+          "unita": "pz",
+          "nota": "solo il succo"
+        },
+        {
+          "nome": "zucchero a velo",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Sbuccia le mele, tagliale a fettine e irrorale con il succo di limone perché non scuriscano.",
+        "Monta le uova con lo zucchero fino a ottenere un composto chiaro e spumoso.",
+        "Aggiungi a filo l'olio e il latte, mescolando.",
+        "Setaccia farina, farina di cocco e lievito e uniscili al composto, mescolando senza grumi.",
+        "Versa metà impasto in una tortiera foderata, distribuisci la maggior parte delle mele e copri con l'impasto restante.",
+        "Decora con le fettine rimaste e cuoci in forno statico a 180°C per circa 55 minuti, verificando la cottura con uno stecchino.",
+        "Fai raffreddare e completa con zucchero a velo."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "mele"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Torta-cocco-e-mele.html"
+      }
+    },
+    {
+      "titolo": "Frittelle ricotta e pere",
+      "categoria": "Lievitati",
+      "porzioni": 30,
+      "tempoPrep": 15,
+      "tempoCottura": 20,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "farina 00",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "latte intero",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "ricotta vaccina",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "pere",
+          "qta": 180,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito di birra fresco",
+          "qta": 6,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": 1,
+          "unita": "pizzico"
+        },
+        {
+          "nome": "olio di semi di arachide per friggere",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "zucchero per rotolare",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Sciogli il lievito nel latte tiepido.",
+        "In una ciotola mescola farina, zucchero e sale, quindi aggiungi la ricotta e il latte con il lievito, ottenendo una pastella densa.",
+        "Sbuccia le pere, tagliale a cubettini e incorporale delicatamente all'impasto.",
+        "Copri e lascia lievitare in un luogo tiepido per circa un'ora, finché il volume è quasi raddoppiato.",
+        "Scalda l'olio e friggi l'impasto a cucchiaiate, girando le frittelle perché si dorino da ogni lato.",
+        "Scolale su carta assorbente e rotolale nello zucchero.",
+        "Servile ancora tiepide."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "pere"
+      ],
+      "stagione": [
+        "ottobre",
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Frittelle-ricotta-e-pere.html"
+      }
+    }
+  ]
+}
