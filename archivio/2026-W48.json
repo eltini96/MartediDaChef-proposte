@@ -1,0 +1,1089 @@
+{
+  "formato": "martedi-da-chef/ricette-1",
+  "settimana": "2026-W48",
+  "aggiornato": "2026-11-23",
+  "nota": "Cavolo nero, broccoli, spinaci, arance e mandarini, con gli ultimi cachi: i sapori di fine novembre.",
+  "ricette": [
+    {
+      "titolo": "Minestra maritata",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 50,
+      "tempoCottura": 240,
+      "difficolta": "Media",
+      "costo": "Medio",
+      "ingredienti": [
+        {
+          "nome": "cotenna di suino",
+          "qta": 450,
+          "unita": "g"
+        },
+        {
+          "nome": "salsiccia",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "costine di maiale",
+          "qta": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "piedino di maiale",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "sedano",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "1 costa"
+        },
+        {
+          "nome": "cipolle",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "carote",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "cavolo nero",
+          "qta": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "scarola",
+          "qta": 600,
+          "unita": "g"
+        },
+        {
+          "nome": "cicoria",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "bietole",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP",
+          "qta": null,
+          "unita": "q.b.",
+          "nota": "da grattugiare"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Metti in una pentola capiente cotenna, piedino, costine e salsiccia, coprili d'acqua fredda e porta a bollore.",
+        "Aggiungi sedano, cipolla e carota interi, regola di sale e lascia sobbollire a fuoco basso per circa 3 ore, schiumando ogni tanto.",
+        "Nel frattempo lava le verdure a foglia e lessale a parte in acqua salata per pochi minuti, poi scolale e strizzale.",
+        "Tagliale grossolanamente e saltale in padella con un filo d'olio fino a farle insaporire.",
+        "Estrai la carne dal brodo, filtralo e tieni da parte le verdure cotte; taglia la carne a pezzi.",
+        "Rimetti nel brodo caldo verdure e carne e cuoci insieme ancora una ventina di minuti.",
+        "Servi la minestra ben calda con pepe e abbondante Parmigiano grattugiato."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "inverno",
+        "verdure a foglia"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Minestra-maritata.html"
+      }
+    },
+    {
+      "titolo": "Risotto all'arancia",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 10,
+      "tempoCottura": 20,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "riso Carnaroli",
+          "qta": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "burro",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "arancia biologica",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "Grana Padano DOP",
+          "qta": 30,
+          "unita": "g",
+          "nota": "da grattugiare"
+        },
+        {
+          "nome": "vino bianco",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "erba cipollina tritata",
+          "qta": 3,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "brodo vegetale",
+          "qta": 1,
+          "unita": "l"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe bianco",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Scalda il brodo e tienilo a bollore leggero accanto ai fornelli.",
+        "Trita finemente la cipolla e falla appassire in metà del burro senza farla colorire.",
+        "Aggiungi il riso e tostalo un paio di minuti, poi sfuma con un goccio di vino bianco.",
+        "Cuoci il riso aggiungendo il brodo poco alla volta, mescolando, per circa 15-16 minuti.",
+        "Grattugia la scorza dell'arancia e spremine il succo; uniscili al riso a fine cottura.",
+        "Togli dal fuoco, manteca con il burro rimasto e il Grana, aggiusta di sale e pepe.",
+        "Lascia riposare un minuto e servi con l'erba cipollina."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "agrumi",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Risotto-all-arancia.html"
+      }
+    },
+    {
+      "titolo": "Pasta con il cavolo nero",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 10,
+      "tempoCottura": 15,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "fusilli",
+          "qta": 320,
+          "unita": "g"
+        },
+        {
+          "nome": "cavolo nero",
+          "qta": 270,
+          "unita": "g",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "pecorino toscano poco stagionato",
+          "qta": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoncino secco",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Pulisci il cavolo nero eliminando le coste dure e tagliando le foglie a strisce.",
+        "Porta a bollore l'acqua salata e cuoci il cavolo per qualche minuto, poi ripescalo con una schiumarola.",
+        "Nella stessa acqua cuoci la pasta per il tempo indicato sulla confezione.",
+        "In una padella scalda l'olio con l'aglio e un po' di peperoncino.",
+        "Unisci il cavolo nero e fallo insaporire, aiutandoti con un mestolino d'acqua di cottura.",
+        "Scola la pasta, mantecala in padella con il cavolo e il pecorino a scaglie.",
+        "Servi subito, con un filo d'olio a crudo."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "cavolo nero",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Pasta-con-il-cavolo-nero.html"
+      }
+    },
+    {
+      "titolo": "Risotto coi broccoli",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 15,
+      "tempoCottura": 25,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "broccoli",
+          "qta": 700,
+          "unita": "g"
+        },
+        {
+          "nome": "scalogno",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "vino bianco",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "riso Carnaroli",
+          "qta": 320,
+          "unita": "g"
+        },
+        {
+          "nome": "brodo vegetale",
+          "qta": 1,
+          "unita": "l"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP",
+          "qta": 50,
+          "unita": "g",
+          "nota": "da grattugiare"
+        },
+        {
+          "nome": "burro",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Dividi i broccoli in cimette e lessale in acqua salata finché sono tenere, poi tienine qualcuna intera da parte.",
+        "Frulla le restanti cimette con un po' della loro acqua di cottura fino a ottenere una crema.",
+        "Soffriggi lo scalogno tritato nell'olio, aggiungi il riso e fallo tostare.",
+        "Sfuma con il vino bianco e lascia evaporare.",
+        "Prosegui la cottura con il brodo caldo, mestolo dopo mestolo, per circa 15 minuti.",
+        "A fine cottura incorpora la crema di broccoli e le cimette tenute da parte.",
+        "Manteca con burro e Parmigiano, pepa e servi."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "broccoli",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Risotto-coi-broccoli.html"
+      }
+    },
+    {
+      "titolo": "Arrosto all'arancia",
+      "categoria": "Secondi",
+      "porzioni": 4,
+      "tempoPrep": 20,
+      "tempoCottura": 120,
+      "difficolta": "Media",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "vitellone (pezzo di reale)",
+          "qta": 1,
+          "unita": "kg"
+        },
+        {
+          "nome": "succo d'arancia",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "arance spremute"
+        },
+        {
+          "nome": "arance",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "1 per la cottura e 1 per guarnire"
+        },
+        {
+          "nome": "burro",
+          "qta": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "vino bianco",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "brandy",
+          "qta": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle bianche",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "amido di mais",
+          "qta": 2,
+          "unita": "cucchiaino"
+        },
+        {
+          "nome": "acqua",
+          "qta": 1,
+          "unita": "cucchiaino"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "fior di sale",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lega l'arrosto con lo spago da cucina perché mantenga la forma e salalo.",
+        "Rosolalo in casseruola con olio e burro, girandolo finché è dorato su tutti i lati.",
+        "Aggiungi la cipolla a fette e sfuma con vino e brandy, lasciando evaporare l'alcol.",
+        "Versa il succo d'arancia, copri e cuoci a fuoco dolce per circa 2 ore, girando la carne ogni tanto.",
+        "Taglia l'arancia rimasta a rondelle e unisci quelle di guarnizione nell'ultima mezz'ora.",
+        "Estrai la carne, sciogli l'amido nell'acqua e aggiungilo al fondo per ottenere una salsa lucida.",
+        "Affetta l'arrosto, completa con la salsa, le arance e un pizzico di fior di sale."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "agrumi",
+        "carne"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Arrosto-all-arancia.html"
+      }
+    },
+    {
+      "titolo": "Polpette di spinaci e ricotta",
+      "categoria": "Secondi",
+      "porzioni": 24,
+      "tempoPrep": 25,
+      "tempoCottura": 25,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "spinaci già puliti",
+          "qta": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "ricotta vaccina",
+          "qta": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "Grana Padano DOP",
+          "qta": 50,
+          "unita": "g",
+          "nota": "da grattugiare"
+        },
+        {
+          "nome": "pangrattato",
+          "qta": 40,
+          "unita": "g",
+          "nota": "per l'impasto"
+        },
+        {
+          "nome": "pangrattato",
+          "qta": null,
+          "unita": "q.b.",
+          "nota": "per impanare"
+        },
+        {
+          "nome": "uova",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 20,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Salta gli spinaci in padella con olio e aglio finché appassiscono, poi lasciali raffreddare.",
+        "Strizzali bene e tritali al coltello.",
+        "In una ciotola amalgama spinaci, ricotta, Grana, pangrattato, sale e pepe.",
+        "Forma delle palline di circa 3 cm con le mani leggermente umide.",
+        "Passa le polpette nell'uovo sbattuto e poi nel pangrattato.",
+        "Disponile su una teglia con carta forno e cuoci a 200 °C per circa 20-25 minuti, finché sono dorate.",
+        "Servile tiepide."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "spinaci",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Polpette-di-spinaci-e-ricotta.html"
+      }
+    },
+    {
+      "titolo": "Spinaci alla romana",
+      "categoria": "Contorni",
+      "porzioni": 4,
+      "tempoPrep": 15,
+      "tempoCottura": 10,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "spinaci",
+          "qta": 1,
+          "unita": "kg"
+        },
+        {
+          "nome": "burro",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "pinoli",
+          "qta": 80,
+          "unita": "g"
+        },
+        {
+          "nome": "uva passa",
+          "qta": 100,
+          "unita": "g"
+        }
+      ],
+      "passi": [
+        "Metti l'uvetta in ammollo in acqua tiepida per un quarto d'ora.",
+        "Lava bene gli spinaci e sbollentali in poca acqua per un paio di minuti.",
+        "Scolali, lasciali intiepidire e strizzali con cura.",
+        "Tosta i pinoli in un padellino asciutto, mescolando, finché profumano.",
+        "Sciogli il burro in una larga padella e aggiungi gli spinaci, facendoli insaporire a fuoco vivo.",
+        "Unisci l'uvetta strizzata e i pinoli e mescola ancora un paio di minuti prima di servire."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "spinaci",
+        "contorno",
+        "vegetariano"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Spinaci-alla-romana.html"
+      }
+    },
+    {
+      "titolo": "Torta rovesciata ai mandarini",
+      "categoria": "Dolci",
+      "porzioni": 8,
+      "tempoPrep": 20,
+      "tempoCottura": 45,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "mandarini",
+          "qta": 40,
+          "unita": "g",
+          "nota": "peso con buccia, per l'impasto"
+        },
+        {
+          "nome": "mandarini",
+          "qta": 4,
+          "unita": "pz",
+          "nota": "per la base, a seconda della grandezza"
+        },
+        {
+          "nome": "uova",
+          "qta": 110,
+          "unita": "g",
+          "nota": "circa 2 medie"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 55,
+          "unita": "g"
+        },
+        {
+          "nome": "amido di mais",
+          "qta": 55,
+          "unita": "g"
+        },
+        {
+          "nome": "olio di semi",
+          "qta": 70,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 2,
+          "unita": "cucchiaio",
+          "nota": "per la base"
+        },
+        {
+          "nome": "lievito in polvere per dolci",
+          "qta": 7,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": 1,
+          "unita": "pizzico"
+        }
+      ],
+      "passi": [
+        "Sbuccia i mandarini della base, eliminando bene la parte bianca, e tagliali a fette sottili.",
+        "Fodera lo stampo con carta forno, cospargi con lo zucchero della base e disponi le fette a mosaico.",
+        "Frulla il mandarino per l'impasto con la buccia, poi uniscilo alle uova e allo zucchero e monta con le fruste.",
+        "Aggiungi a filo l'olio, poi setaccia farina, amido, lievito e sale e incorporali delicatamente.",
+        "Versa l'impasto sulle fette di mandarino e livella.",
+        "Cuoci a 170 °C in forno statico per circa 45 minuti, facendo la prova stecchino.",
+        "Lascia intiepidire e rovescia la torta su un piatto da portata."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "agrumi",
+        "torta"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Torta-rovesciata-ai-mandarini.html"
+      }
+    },
+    {
+      "titolo": "Crepe Suzette",
+      "categoria": "Dolci",
+      "porzioni": 4,
+      "tempoPrep": 30,
+      "tempoCottura": 20,
+      "difficolta": "Media",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "uova",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "medie"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "latte intero",
+          "qta": 300,
+          "unita": "ml"
+        },
+        {
+          "nome": "burro",
+          "qta": 40,
+          "unita": "g",
+          "nota": "per la pastella"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 1,
+          "unita": "cucchiaio",
+          "nota": "per la pastella"
+        },
+        {
+          "nome": "scorza d'arancia",
+          "qta": 0.5,
+          "unita": "pz"
+        },
+        {
+          "nome": "arance",
+          "qta": 3,
+          "unita": "pz"
+        },
+        {
+          "nome": "succo di limone",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "Grand Marnier",
+          "qta": 150,
+          "unita": "ml"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 130,
+          "unita": "g",
+          "nota": "per la salsa"
+        },
+        {
+          "nome": "burro",
+          "qta": 80,
+          "unita": "g",
+          "nota": "per la salsa"
+        }
+      ],
+      "passi": [
+        "Sciogli il burro e frulla o sbatti insieme uova, farina, latte, zucchero, scorza e burro fuso fino a una pastella liscia.",
+        "Lasciala riposare in frigo per mezz'ora.",
+        "Cuoci le crepe in una padella antiaderente leggermente unta, circa un minuto per lato.",
+        "Per la salsa fai caramellare lo zucchero, aggiungi burro, succo d'arancia e di limone e riduci fino a renderla sciropposa.",
+        "Immergi le crepe nella salsa, piegale in quattro e rimettile nella salsa.",
+        "Unisci il liquore, fai evaporare un attimo l'alcol e servi subito, con spicchi d'arancia."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "agrumi",
+        "dessert"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Crepe-Suzette.html"
+      }
+    },
+    {
+      "titolo": "Torta salata di rose",
+      "categoria": "Lievitati",
+      "porzioni": 6,
+      "tempoPrep": 30,
+      "tempoCottura": 45,
+      "difficolta": "Media",
+      "costo": "Medio",
+      "ingredienti": [
+        {
+          "nome": "latte intero",
+          "qta": 140,
+          "unita": "g",
+          "nota": "a temperatura ambiente"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "acqua",
+          "qta": 80,
+          "unita": "g",
+          "nota": "a temperatura ambiente"
+        },
+        {
+          "nome": "lievito di birra secco",
+          "qta": 4,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": 10,
+          "unita": "g",
+          "nota": "per l'impasto"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 20,
+          "unita": "g",
+          "nota": "per l'impasto"
+        },
+        {
+          "nome": "bietole rosse",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "prosciutto cotto",
+          "qta": 140,
+          "unita": "g"
+        },
+        {
+          "nome": "Edamer",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 20,
+          "unita": "g",
+          "nota": "per le bietole"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Impasta farina, latte, acqua, lievito, sale e olio fino a un panetto liscio e fai lievitare coperto per circa un'ora, finché raddoppia.",
+        "Lessa le bietole, strizzale e saltale in padella con olio e aglio; sala, pepa e lascia raffreddare.",
+        "Stendi l'impasto in un rettangolo e farcisci con prosciutto, formaggio a fette e bietole, lasciando i bordi liberi.",
+        "Arrotola e taglia il rotolo in tranci spessi circa 4 cm.",
+        "Sistema i tranci in piedi in una tortiera, vicini tra loro, e lascia lievitare ancora 30 minuti.",
+        "Cuoci a 180 °C per 40-45 minuti finché la superficie è dorata.",
+        "Servi tiepida."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "lievitato",
+        "torta salata"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Torta-salata-di-rose.html"
+      }
+    },
+    {
+      "titolo": "Crostata di patate",
+      "categoria": "Antipasti",
+      "porzioni": 6,
+      "tempoPrep": 15,
+      "tempoCottura": 45,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "qta": 550,
+          "unita": "g"
+        },
+        {
+          "nome": "prosciutto cotto",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "Edamer",
+          "qta": 100,
+          "unita": "g",
+          "nota": "a fette"
+        },
+        {
+          "nome": "gorgonzola dolce",
+          "qta": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "panna fresca liquida",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "timo",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Sbuccia le patate e affettale sottilissime, meglio con la mandolina.",
+        "Fodera uno stampo con carta forno e disponi uno strato di patate a scaglie, sovrapposte, anche sul bordo.",
+        "Distribuisci prosciutto e Edamer a pezzetti sul fondo.",
+        "Sciogli il gorgonzola con la panna a bagnomaria, uniscivi l'uovo, sale e pepe.",
+        "Versa la crema sul ripieno e chiudi con altre patate e le foglioline di timo.",
+        "Cuoci a 200 °C per circa 45 minuti, coprendo con stagnola se si scurisce troppo.",
+        "Lascia riposare qualche minuto e servi a spicchi."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "patate",
+        "torta salata"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Crostata-di-patate.html"
+      }
+    },
+    {
+      "titolo": "Bicchierini cheesecake ai cachi",
+      "categoria": "Dolci",
+      "porzioni": 4,
+      "tempoPrep": 20,
+      "tempoCottura": 5,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "biscotti secchi",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "burro morbido",
+          "qta": 75,
+          "unita": "g",
+          "nota": "per la base"
+        },
+        {
+          "nome": "formaggio fresco spalmabile",
+          "qta": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "mascarpone",
+          "qta": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "panna fresca liquida",
+          "qta": 250,
+          "unita": "g"
+        },
+        {
+          "nome": "cachi maturi",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "per la crema"
+        },
+        {
+          "nome": "zucchero a velo",
+          "qta": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "cachi mela",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "per la finitura"
+        },
+        {
+          "nome": "burro",
+          "qta": 10,
+          "unita": "g",
+          "nota": "per la finitura"
+        },
+        {
+          "nome": "zucchero a velo",
+          "qta": 10,
+          "unita": "g",
+          "nota": "per la finitura"
+        },
+        {
+          "nome": "estratto di vaniglia",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Trita i biscotti e mescolali al burro morbido; distribuisci il composto sul fondo di quattro bicchierini e pressalo.",
+        "Frulla la polpa dei cachi maturi fino a farne una purea.",
+        "Monta la panna, poi incorporala a formaggio spalmabile, mascarpone, zucchero a velo e vaniglia.",
+        "Unisci la purea di cachi alla crema, lasciandola un po' marmorizzata.",
+        "Riempi i bicchierini e tienili in frigo per almeno 2 ore.",
+        "Taglia a dadini i cachi mela e saltali in padella con burro e zucchero a velo per qualche minuto.",
+        "Guarnisci i bicchierini con i cachi caramellati e servi."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "cachi",
+        "dessert al cucchiaio"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Bicchierini-cheesecake-ai-cachi.html"
+      }
+    }
+  ]
+}
