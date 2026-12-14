@@ -1,0 +1,1079 @@
+{
+  "formato": "martedi-da-chef/ricette-1",
+  "settimana": "2026-W50",
+  "aggiornato": "2026-12-07",
+  "nota": "Cavolfiori, broccoli, porri e cavolo nero, le prime arance e i dolci di Natale: i sapori di inizio dicembre.",
+  "ricette": [
+    {
+      "titolo": "Orecchiette broccoli e salsiccia",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 20,
+      "tempoCottura": 15,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "orecchiette",
+          "qta": 320,
+          "unita": "g"
+        },
+        {
+          "nome": "broccoli",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "salsiccia",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "vino bianco",
+          "qta": 40,
+          "unita": "ml"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "timo",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "rametti"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Dividi i broccoli in cimette piccole e sbollentale per 3-4 minuti in acqua salata, poi scolale tenendo l'acqua per la pasta.",
+        "Togli il budello alla salsiccia e sgranala con le mani.",
+        "Scalda l'olio in una padella larga con l'aglio schiacciato, il timo e il rosmarino, poi rosola la salsiccia finché prende colore.",
+        "Sfuma con il vino bianco e lascia evaporare, quindi aggiungi i broccoli e cuoci ancora qualche minuto, schiacciandone alcuni per fare una crema.",
+        "Lessa le orecchiette nell'acqua dei broccoli e scolale al dente, conservando un mestolo di acqua di cottura.",
+        "Salta la pasta nel condimento aggiungendo un po' di acqua se serve, regola di sale, macina il pepe e servi subito."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "autunno",
+        "inverno"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Orecchiette-broccoli-e-salsiccia.html"
+      }
+    },
+    {
+      "titolo": "Pasta cavolfiore e guanciale",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 15,
+      "tempoCottura": 20,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "mezze maniche rigate",
+          "qta": 320,
+          "unita": "g"
+        },
+        {
+          "nome": "guanciale",
+          "qta": 120,
+          "unita": "g"
+        },
+        {
+          "nome": "cavolfiore",
+          "qta": 350,
+          "unita": "g"
+        },
+        {
+          "nome": "timo",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Elimina le foglie e il torsolo del cavolfiore e riducilo in cimette piccole.",
+        "Taglia il guanciale a listarelle e rosolalo in una padella antiaderente, senza grassi aggiunti, finché diventa dorato e croccante.",
+        "Metti da parte metà del guanciale e nel suo grasso fai insaporire le cimette di cavolfiore con un po' di timo.",
+        "Aggiungi qualche cucchiaio di acqua calda e cuoci coperto per circa 10 minuti, finché il cavolfiore si ammorbidisce.",
+        "Lessa la pasta in acqua salata, scolala al dente e conserva un po' di acqua di cottura.",
+        "Mantecala nella padella con il cavolfiore, un goccio di acqua e una macinata di pepe, poi completa con il guanciale tenuto da parte."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Pasta-cavolfiore-e-guanciale.html"
+      }
+    },
+    {
+      "titolo": "Vellutata di porri con crostini saporiti",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 15,
+      "tempoCottura": 40,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "porri",
+          "qta": 600,
+          "unita": "g",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "patate gialle",
+          "qta": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "acqua",
+          "qta": 1.5,
+          "unita": "l"
+        },
+        {
+          "nome": "pane",
+          "qta": 130,
+          "unita": "g"
+        },
+        {
+          "nome": "yogurt bianco naturale",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "rosmarino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "salvia",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "paprika dolce",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Pulisci i porri eliminando le radici e le foglie più dure, poi tagliali a rondelle e sciacquali bene.",
+        "Sbuccia le patate e riducile a cubetti.",
+        "In una pentola scalda un filo d'olio, fai appassire i porri per qualche minuto, unisci le patate e coprile con l'acqua.",
+        "Sala e cuoci a fuoco dolce per circa 35 minuti, finché le verdure sono morbide.",
+        "Nel frattempo taglia il pane a dadini, condiscilo con olio, rosmarino, salvia tritata, paprika e sale e tostalo in forno caldo fino a doratura.",
+        "Frullala la zuppa con un mixer a immersione fino a renderla liscia e servila con un cucchiaio di yogurt, un pizzico di paprika e i crostini."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "zuppa"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio",
+        "febbraio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Vellutata-di-porri-con-crostini-saporiti.html"
+      }
+    },
+    {
+      "titolo": "Zuppa di cavolo nero e ceci",
+      "categoria": "Primi",
+      "porzioni": 4,
+      "tempoPrep": 30,
+      "tempoCottura": 130,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "ceci secchi",
+          "qta": 250,
+          "unita": "g",
+          "nota": "da ammollare la sera prima"
+        },
+        {
+          "nome": "cavolo nero",
+          "qta": 400,
+          "unita": "g",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "patate dolci",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "cipolle",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "sedano",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "carote",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "brodo vegetale",
+          "qta": 600,
+          "unita": "ml"
+        },
+        {
+          "nome": "alloro",
+          "qta": 1,
+          "unita": "foglia"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "pane di segale",
+          "qta": 4,
+          "unita": "pz",
+          "nota": "fette"
+        },
+        {
+          "nome": "curry",
+          "qta": 1,
+          "unita": "cucchiaio"
+        },
+        {
+          "nome": "timo",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lascia i ceci in ammollo in acqua fredda per una notte, poi scolali.",
+        "Lessa i ceci in acqua con l'alloro per circa 1 ora e mezza, finché sono teneri, e scolali.",
+        "Trita cipolla, sedano e carote e falli appassire in una casseruola con olio, aglio e rosmarino.",
+        "Aggiungi le patate dolci a cubetti, il cavolo nero tagliato a listarelle senza la costa dura e i ceci, poi copri con il brodo caldo.",
+        "Cuoci con il coperchio per circa 30 minuti, regolando di sale e pepe.",
+        "Condisci le fette di pane con olio, curry e timo, tostale in forno e servile con la zuppa ben calda."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "zuppa",
+        "legumi"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio",
+        "febbraio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Zuppa-di-cavolo-nero-e-ceci.html"
+      }
+    },
+    {
+      "titolo": "Salsiccia e patate al forno",
+      "categoria": "Secondi",
+      "porzioni": 4,
+      "tempoPrep": 10,
+      "tempoCottura": 40,
+      "difficolta": "Facile",
+      "costo": "Medio",
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "salsiccia",
+          "qta": 500,
+          "unita": "g"
+        },
+        {
+          "nome": "salvia",
+          "qta": 4,
+          "unita": "foglia"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "rametti"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "acqua",
+          "qta": 30,
+          "unita": "ml"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Scalda il forno statico a 200 °C.",
+        "Sbuccia le patate, tagliale a tocchetti e mettile in una teglia con olio, acqua, sale, pepe, aglio e le erbe aromatiche.",
+        "Mescola bene in modo che i pezzi siano ben unti e inforna per 15 minuti.",
+        "Nel frattempo taglia la salsiccia in pezzi di 5-6 cm e bucherellala con una forchetta.",
+        "Aggiungi la salsiccia nella teglia e prosegui la cottura per altri 25 minuti, girando tutto a metà tempo.",
+        "Servi caldo con il fondo di cottura."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "forno"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Salsiccia-e-patate-al-forno.html"
+      }
+    },
+    {
+      "titolo": "Torta salata con broccoli",
+      "categoria": "Secondi",
+      "porzioni": 8,
+      "tempoPrep": 15,
+      "tempoCottura": 60,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "pasta sfoglia tonda",
+          "qta": 230,
+          "unita": "g"
+        },
+        {
+          "nome": "broccoli romaneschi",
+          "qta": 500,
+          "unita": "g",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "broccoli",
+          "qta": 500,
+          "unita": "g",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "scamorza affumicata",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "acciughe",
+          "qta": 20,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "uova",
+          "qta": 4,
+          "unita": "pz",
+          "nota": "1 serve per spennellare"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 25,
+          "unita": "g"
+        },
+        {
+          "nome": "peperoncino fresco",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Dividi i broccoli in cimette e lessale per 5 minuti in acqua salata, poi scolale bene.",
+        "In padella scalda l'olio con aglio, acciughe e un po' di peperoncino, quindi salta i broccoli per qualche minuto e lasciali raffreddare.",
+        "Sbatti 3 uova con il Parmigiano, sale e pepe e unisci i broccoli freddi.",
+        "Fodera una tortiera con la pasta sfoglia, bucherellala e distribuisci la scamorza a cubetti sul fondo.",
+        "Versa il composto di broccoli e uova, ripiega i bordi verso l'interno e spennella la sfoglia con l'uovo rimasto.",
+        "Cuoci in forno a 180 °C per circa 40 minuti, fino a doratura, e servi tiepida."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "torta salata"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Torta-salata-con-broccoli.html"
+      }
+    },
+    {
+      "titolo": "Cavolfiori gratinati",
+      "categoria": "Contorni",
+      "porzioni": 6,
+      "tempoPrep": 15,
+      "tempoCottura": 35,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "cavolfiore",
+          "qta": 1.5,
+          "unita": "kg",
+          "nota": "da pulire"
+        },
+        {
+          "nome": "Parmigiano Reggiano DOP",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "latte intero",
+          "qta": 500,
+          "unita": "ml"
+        },
+        {
+          "nome": "burro",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "noce moscata",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Dividi il cavolfiore in cimette e lessale in acqua salata per circa 8 minuti, poi scolale e lasciale asciugare.",
+        "Prepara la besciamella: sciogli il burro, unisci la farina e mescola per un minuto.",
+        "Versa il latte a filo mescolando con una frusta fino a ottenere una crema liscia e cuocila 5-6 minuti.",
+        "Insaporisci con sale, pepe e noce moscata.",
+        "Disponi i cavolfiori in una pirofila, coprili con la besciamella e spolverizza con il Parmigiano.",
+        "Gratina in forno a 200 °C per 15-20 minuti, finché la superficie è dorata."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "forno"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio",
+        "febbraio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Cavolfiori-gratinati.html"
+      }
+    },
+    {
+      "titolo": "Fagottini ai broccoli e ricotta",
+      "categoria": "Antipasti",
+      "porzioni": 4,
+      "tempoPrep": 40,
+      "tempoCottura": 40,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "pasta sfoglia rettangolare",
+          "qta": 230,
+          "unita": "g"
+        },
+        {
+          "nome": "broccoli",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "patate",
+          "qta": 90,
+          "unita": "g"
+        },
+        {
+          "nome": "ricotta vaccina",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "salsiccia",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "rosmarino",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "rametto"
+        },
+        {
+          "nome": "tuorli",
+          "qta": 1,
+          "unita": "pz",
+          "nota": "per spennellare"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lessa le patate a pezzetti insieme alle cimette di broccoli finché sono tenere, poi scolale e schiacciale grossolanamente.",
+        "Sgrana la salsiccia e rosolala in padella con un filo d'olio, l'aglio e il rosmarino.",
+        "Unisci broccoli e patate alla salsiccia, lascia insaporire pochi minuti e fai raffreddare.",
+        "Mescola il tutto con la ricotta e regola di sale e pepe.",
+        "Stendi la sfoglia, ritaglia dei quadrati e farciscili al centro, poi chiudili a fagottino pizzicando i bordi.",
+        "Spennella con il tuorlo e inforna a 200 °C per circa 25 minuti, finché sono gonfi e dorati."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "finger food"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Fagottini-ai-broccoli-e-ricotta.html"
+      }
+    },
+    {
+      "titolo": "Mini gateau di lenticchie",
+      "categoria": "Antipasti",
+      "porzioni": 8,
+      "tempoPrep": 30,
+      "tempoCottura": 60,
+      "difficolta": "Media",
+      "costo": "Medio",
+      "ingredienti": [
+        {
+          "nome": "patate",
+          "qta": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "lenticchie",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "spinaci",
+          "qta": 400,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "qta": 1,
+          "unita": "pz"
+        },
+        {
+          "nome": "mozzarella",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "Grana Padano DOP",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "pangrattato",
+          "qta": 40,
+          "unita": "g"
+        },
+        {
+          "nome": "aglio",
+          "qta": 1,
+          "unita": "spicchio"
+        },
+        {
+          "nome": "burro",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 30,
+          "unita": "g"
+        },
+        {
+          "nome": "sale fino",
+          "qta": null,
+          "unita": "q.b."
+        },
+        {
+          "nome": "pepe nero",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lessa le lenticchie in acqua non salata per circa 30-40 minuti finché sono tenere, poi scolale.",
+        "Cuoci le patate con la buccia, sbucciale e schiacciale ancora calde.",
+        "Fai appassire gli spinaci in padella con olio e aglio, strizzali e tritali.",
+        "Unisci alle patate le lenticchie, gli spinaci, l'uovo, il Grana, sale e pepe e mescola fino a un impasto omogeneo.",
+        "Imburra gli stampini e cospargili di pangrattato, poi riempili a strati con l'impasto e piccoli dadi di mozzarella.",
+        "Completa con fiocchetti di burro e pangrattato e cuoci in forno a 200 °C per 20 minuti, poi sforma tiepidi."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "legumi"
+      ],
+      "stagione": [
+        "novembre",
+        "dicembre",
+        "gennaio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Mini-gateau-di-lenticchie.html"
+      }
+    },
+    {
+      "titolo": "Torta rovesciata all'arancia",
+      "categoria": "Dolci",
+      "porzioni": 8,
+      "tempoPrep": 40,
+      "tempoCottura": 45,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "farina 00",
+          "qta": 230,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "qta": 3,
+          "unita": "pz",
+          "nota": "piccole"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 180,
+          "unita": "g"
+        },
+        {
+          "nome": "olio di semi di arachide",
+          "qta": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "succo d'arancia",
+          "qta": 90,
+          "unita": "ml",
+          "nota": "di circa 2 arance"
+        },
+        {
+          "nome": "lievito in polvere per dolci",
+          "qta": 16,
+          "unita": "g"
+        },
+        {
+          "nome": "arance",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "per decorare"
+        }
+      ],
+      "passi": [
+        "Pela le arance al vivo e affettale a rondelle sottili, eliminando i semi.",
+        "Fodera uno stampo con carta forno e disponi le rondelle sul fondo, leggermente sovrapposte.",
+        "Monta le uova con lo zucchero fino a ottenere un composto chiaro e spumoso.",
+        "Versa a filo l'olio e il succo d'arancia, poi aggiungi farina e lievito setacciati mescolando dal basso verso l'alto.",
+        "Colma lo stampo con l'impasto sopra le arance.",
+        "Cuoci in forno statico a 170 °C per circa 45 minuti, lascia intiepidire e capovolgi la torta sul piatto."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "agrumi"
+      ],
+      "stagione": [
+        "dicembre",
+        "gennaio",
+        "febbraio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Torta-rovesciata-all-arancia.html"
+      }
+    },
+    {
+      "titolo": "Pan d'arancio",
+      "categoria": "Dolci",
+      "porzioni": 8,
+      "tempoPrep": 30,
+      "tempoCottura": 80,
+      "difficolta": "Facile",
+      "costo": "Basso",
+      "ingredienti": [
+        {
+          "nome": "arance",
+          "qta": 400,
+          "unita": "g",
+          "nota": "con buccia edibile non trattata"
+        },
+        {
+          "nome": "farina 00",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 300,
+          "unita": "g"
+        },
+        {
+          "nome": "uova",
+          "qta": 3,
+          "unita": "pz",
+          "nota": "medie"
+        },
+        {
+          "nome": "latte intero",
+          "qta": 100,
+          "unita": "ml"
+        },
+        {
+          "nome": "olio di semi di girasole",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito in polvere per dolci",
+          "qta": 16,
+          "unita": "g"
+        },
+        {
+          "nome": "gocce di cioccolato fondente",
+          "qta": 60,
+          "unita": "g"
+        },
+        {
+          "nome": "marmellata di arance",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Lava le arance, tagliale a spicchi senza i semi e cuocile in acqua per circa 40 minuti, poi scolale e lasciale raffreddare.",
+        "Frullale intere, buccia compresa, ottenendo una purea liscia.",
+        "Monta le uova con lo zucchero, quindi unisci latte, olio e la purea di arancia.",
+        "Incorpora farina e lievito setacciati e infine le gocce di cioccolato infarinate.",
+        "Versa in uno stampo da plumcake imburrato e cuoci a 170 °C per circa 40 minuti.",
+        "Sforma, lascia raffreddare e spennella la superficie con un po' di marmellata di arance."
+      ],
+      "note": "",
+      "foto": null,
+      "tag": [
+        "inverno",
+        "agrumi"
+      ],
+      "stagione": [
+        "dicembre",
+        "gennaio",
+        "febbraio"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Pan-d-arancio.html"
+      }
+    },
+    {
+      "titolo": "Pangiallo romano",
+      "categoria": "Lievitati",
+      "porzioni": 6,
+      "tempoPrep": 30,
+      "tempoCottura": 40,
+      "difficolta": "Media",
+      "costo": "Medio",
+      "ingredienti": [
+        {
+          "nome": "farina 00",
+          "qta": 200,
+          "unita": "g"
+        },
+        {
+          "nome": "lievito di birra fresco",
+          "qta": 10,
+          "unita": "g"
+        },
+        {
+          "nome": "zucchero",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "arancia candita",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "cedro candito",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "pinoli",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "noci",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "mandorle",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "nocciole",
+          "qta": 100,
+          "unita": "g"
+        },
+        {
+          "nome": "uva sultanina",
+          "qta": 150,
+          "unita": "g"
+        },
+        {
+          "nome": "cannella in polvere",
+          "qta": 1,
+          "unita": "cucchiaino"
+        },
+        {
+          "nome": "olio extravergine d'oliva",
+          "qta": 50,
+          "unita": "g"
+        },
+        {
+          "nome": "albumi",
+          "qta": 2,
+          "unita": "pz"
+        },
+        {
+          "nome": "acqua",
+          "qta": 300,
+          "unita": "ml"
+        },
+        {
+          "nome": "zafferano",
+          "qta": 2,
+          "unita": "pz",
+          "nota": "bustine"
+        },
+        {
+          "nome": "farina 00",
+          "qta": null,
+          "unita": "q.b."
+        }
+      ],
+      "passi": [
+        "Scalda l'acqua tiepida, sciogli il lievito con un cucchiaino di zucchero e lascia attivare per qualche minuto.",
+        "Tosta leggermente in forno mandorle, nocciole, noci e pinoli, poi tritali grossolanamente insieme ai canditi.",
+        "Mescola la frutta secca, i canditi, l'uvetta ammollata e strizzata, lo zucchero rimasto, la cannella e metà della farina.",
+        "Aggiungi l'olio e il lievito sciolto e impasta, unendo la farina restante fino a ottenere un composto denso e appiccicoso.",
+        "Forma delle palle schiacciate, lasciale riposare circa 30 minuti, poi spennellale con gli albumi sbattuti.",
+        "Cuoci a 180 °C per circa 40 minuti, finché la superficie è dorata e lucida; per il colore classico puoi lucidare con acqua e zafferano a metà cottura."
+      ],
+      "note": "Dolce tradizionale romano di Natale: la dose originale indica 2 porzioni, qui ne sono indicate 6 per la quantità di impasto.",
+      "foto": null,
+      "tag": [
+        "Natale",
+        "inverno"
+      ],
+      "stagione": [
+        "dicembre"
+      ],
+      "preferita": false,
+      "fonte": {
+        "nome": "GialloZafferano",
+        "url": "https://ricette.giallozafferano.it/Pangiallo-romano.html"
+      }
+    }
+  ]
+}
